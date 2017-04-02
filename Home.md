@@ -51,7 +51,7 @@
             Save operator type.<br>
             &rarr; C
           </td>
-)          <td>
+          <td>
             Save operator type.<br>
             &rarr; No change.
           </td>
